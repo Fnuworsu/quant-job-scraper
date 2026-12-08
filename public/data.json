@@ -5,11 +5,11 @@
     "url": "https://group1.applicantpro.com/jobs/4192883",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8582938452945228,
+    "categoryConfidence": 0.8579145048255753,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-06-24T19:30:52.838Z",
-    "lastSeenAt": "2026-11-17T17:19:21.297Z",
-    "dateScraped": "2026-11-17T17:19:21.297Z"
+    "lastSeenAt": "2026-12-08T01:04:58.829Z",
+    "dateScraped": "2026-12-08T01:04:58.829Z"
   },
   {
     "company": "PDT Partners",
@@ -20,8 +20,8 @@
     "categoryConfidence": 0.9107491036029958,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-11-17T17:20:09.412Z",
-    "dateScraped": "2026-11-17T17:20:09.412Z"
+    "lastSeenAt": "2026-12-08T01:05:53.013Z",
+    "dateScraped": "2026-12-08T01:05:53.013Z"
   },
   {
     "company": "PDT Partners",
@@ -32,8 +32,8 @@
     "categoryConfidence": 0.8770156044649231,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-11-17T17:20:09.412Z",
-    "dateScraped": "2026-11-17T17:20:09.412Z"
+    "lastSeenAt": "2026-12-08T01:05:53.013Z",
+    "dateScraped": "2026-12-08T01:05:53.013Z"
   },
   {
     "company": "Group One Trading",
@@ -41,11 +41,11 @@
     "url": "https://group1.applicantpro.com/jobs/4200875",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8643139748056126,
+    "categoryConfidence": 0.8634631842388518,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-09-09T14:06:51.682Z",
-    "lastSeenAt": "2026-11-17T17:19:21.297Z",
-    "dateScraped": "2026-11-17T17:19:21.297Z"
+    "lastSeenAt": "2026-12-08T01:04:58.829Z",
+    "dateScraped": "2026-12-08T01:04:58.829Z"
   },
   {
     "company": "Group One Trading",
@@ -53,11 +53,11 @@
     "url": "https://group1.applicantpro.com/jobs/4205954",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8634428864769365,
+    "categoryConfidence": 0.8625059108215235,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-09-14T16:07:53.157Z",
-    "lastSeenAt": "2026-11-17T17:19:21.297Z",
-    "dateScraped": "2026-11-17T17:19:21.297Z"
+    "lastSeenAt": "2026-12-08T01:04:58.829Z",
+    "dateScraped": "2026-12-08T01:04:58.829Z"
   },
   {
     "company": "Gelber Group",
@@ -68,8 +68,8 @@
     "categoryConfidence": 0.774740897178323,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-09-26T20:30:23.827Z",
-    "lastSeenAt": "2026-11-17T17:19:07.520Z",
-    "dateScraped": "2026-11-17T17:19:07.520Z"
+    "lastSeenAt": "2026-12-08T01:04:47.012Z",
+    "dateScraped": "2026-12-08T01:04:47.012Z"
   },
   {
     "company": "G-Research",
@@ -77,11 +77,11 @@
     "url": "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer",
     "category": "new-grad",
     "jobTrack": null,
-    "categoryConfidence": 0.7971894309385614,
+    "categoryConfidence": 0.7953744345725386,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-05T19:01:40.587Z",
-    "lastSeenAt": "2026-11-17T17:19:00.819Z",
-    "dateScraped": "2026-11-17T17:19:00.819Z"
+    "lastSeenAt": "2026-12-08T01:04:41.096Z",
+    "dateScraped": "2026-12-08T01:04:41.096Z"
   },
   {
     "company": "PDT Partners",
@@ -92,32 +92,32 @@
     "categoryConfidence": 0.8618105839780819,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-08T00:01:34.069Z",
-    "lastSeenAt": "2026-11-17T17:20:09.412Z",
-    "dateScraped": "2026-11-17T17:20:09.412Z"
+    "lastSeenAt": "2026-12-08T01:05:53.013Z",
+    "dateScraped": "2026-12-08T01:05:53.013Z"
   },
   {
     "company": "WorldQuant",
-    "title": "Data Science Intern",
+    "title": "Data Science Intern Beijing or Shanghai, China",
     "url": "https://www.worldquant.com/career-listing?id=4069460006",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8496680053734641,
+    "categoryConfidence": 0.7992461176159276,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-11-17T17:21:50.915Z",
-    "dateScraped": "2026-11-17T17:21:50.915Z"
+    "lastSeenAt": "2026-12-08T01:07:24.980Z",
+    "dateScraped": "2026-12-08T01:07:24.980Z"
   },
   {
     "company": "WorldQuant",
-    "title": "Quantitative Research Intern",
+    "title": "Quantitative Research Intern Beijing or Shanghai, China",
     "url": "https://www.worldquant.com/career-listing?id=4084570006",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8798032279284109,
+    "categoryConfidence": 0.82030152776165,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-11-17T17:21:50.915Z",
-    "dateScraped": "2026-11-17T17:21:50.915Z"
+    "lastSeenAt": "2026-12-08T01:07:24.980Z",
+    "dateScraped": "2026-12-08T01:07:24.980Z"
   },
   {
     "company": "Akuna Capital",
@@ -128,8 +128,8 @@
     "categoryConfidence": 0.8548448720564861,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-16T19:10:17.858Z",
-    "lastSeenAt": "2026-11-17T17:16:52.357Z",
-    "dateScraped": "2026-11-17T17:16:52.357Z"
+    "lastSeenAt": "2026-12-08T01:02:32.908Z",
+    "dateScraped": "2026-12-08T01:02:32.908Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -140,8 +140,8 @@
     "categoryConfidence": 0.9188851241313432,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-11-17T17:18:18.284Z",
-    "dateScraped": "2026-11-17T17:18:18.284Z"
+    "lastSeenAt": "2026-12-08T01:04:01.211Z",
+    "dateScraped": "2026-12-08T01:04:01.211Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -152,8 +152,8 @@
     "categoryConfidence": 0.8955877356942339,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-11-17T17:18:18.284Z",
-    "dateScraped": "2026-11-17T17:18:18.284Z"
+    "lastSeenAt": "2026-12-08T01:04:01.211Z",
+    "dateScraped": "2026-12-08T01:04:01.211Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -164,8 +164,8 @@
     "categoryConfidence": 0.9484760817193281,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-11-17T17:18:18.284Z",
-    "dateScraped": "2026-11-17T17:18:18.284Z"
+    "lastSeenAt": "2026-12-08T01:04:01.211Z",
+    "dateScraped": "2026-12-08T01:04:01.211Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -176,8 +176,8 @@
     "categoryConfidence": 0.8244019332756262,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-11-17T17:18:18.284Z",
-    "dateScraped": "2026-11-17T17:18:18.284Z"
+    "lastSeenAt": "2026-12-08T01:04:01.211Z",
+    "dateScraped": "2026-12-08T01:04:01.211Z"
   },
   {
     "company": "Headlands Technologies",
@@ -188,8 +188,8 @@
     "categoryConfidence": 0.7786437367361064,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T22:59:14.749Z",
-    "lastSeenAt": "2026-11-17T17:19:28.493Z",
-    "dateScraped": "2026-11-17T17:19:28.493Z"
+    "lastSeenAt": "2026-12-08T01:05:05.562Z",
+    "dateScraped": "2026-12-08T01:05:05.562Z"
   },
   {
     "company": "G-Research",
@@ -200,43 +200,55 @@
     "categoryConfidence": 0.6910209199416518,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-11-15T16:46:44.716Z",
-    "lastSeenAt": "2026-11-17T17:19:00.819Z",
-    "dateScraped": "2026-11-17T17:19:00.819Z"
+    "lastSeenAt": "2026-12-08T01:04:41.096Z",
+    "dateScraped": "2026-12-08T01:04:41.096Z"
   },
   {
-    "company": "Brevan Howard",
-    "title": "2027 Summer Internship Program – Trading, Abu Dhabi",
-    "url": "https://careers.brevanhoward.com/gb/en/job/JR101586/2027-Summer-Internship-Program-Trading-Abu-Dhabi",
+    "company": "Akuna Capital",
+    "title": "Software Engineer Intern - Python, Summer 2027 Chicago",
+    "url": "https://akunacapital.com/careers/job/8018853/software-engineer-intern---python-summer-2027?gh_jid=8018853",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8621749651621973,
+    "categoryConfidence": 0.8899401382287824,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
-    "firstSeenAt": "2026-11-16T14:27:16.655Z",
-    "lastSeenAt": "2026-11-17T17:17:53.370Z",
-    "dateScraped": "2026-11-17T17:17:53.370Z"
+    "firstSeenAt": "2026-12-08T01:02:32.908Z",
+    "lastSeenAt": "2026-12-08T01:02:32.908Z",
+    "dateScraped": "2026-12-08T01:02:32.908Z"
   },
   {
-    "company": "Brevan Howard",
-    "title": "Apply Now 2027 Summer Internship Program – Trading, Abu Dhabi",
-    "url": "https://careers.brevanhoward.com/gb/en/hvhapply?jobSeqNo=BHABHAGBJR101586EXTERNALENGB",
-    "category": "internship",
+    "company": "Akuna Capital",
+    "title": "Trading Sneak Peek Program: August 2027 Chicago",
+    "url": "https://akunacapital.com/careers/job/8011610/trading-sneak-peek-program-august-2027?gh_jid=8011610",
+    "category": "program",
     "jobTrack": null,
-    "categoryConfidence": 0.8399369252497779,
+    "categoryConfidence": 0.6744994539479834,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
-    "firstSeenAt": "2026-11-16T14:27:16.655Z",
-    "lastSeenAt": "2026-11-17T17:17:53.370Z",
-    "dateScraped": "2026-11-17T17:17:53.370Z"
+    "firstSeenAt": "2026-12-08T01:02:32.908Z",
+    "lastSeenAt": "2026-12-08T01:02:32.908Z",
+    "dateScraped": "2026-12-08T01:02:32.908Z"
   },
   {
-    "company": "Peak6",
-    "title": "Campus Student Founder / Teacher",
-    "url": "https://peak6-prod.ongig.com/jobs/marketing/austin-texas-united-states-of-america/campus-student-founder-teacher/JR105125",
-    "category": "new-grad",
+    "company": "Akuna Capital",
+    "title": "Trading Sneak Peek Program: January 2027 Chicago",
+    "url": "https://akunacapital.com/careers/job/8011500/trading-sneak-peek-program-january-2027?gh_jid=8011500",
+    "category": "program",
     "jobTrack": null,
-    "categoryConfidence": 0.7258717957479888,
+    "categoryConfidence": 0.6672174923541141,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
-    "firstSeenAt": "2026-11-17T17:20:11.648Z",
-    "lastSeenAt": "2026-11-17T17:20:11.648Z",
-    "dateScraped": "2026-11-17T17:20:11.648Z"
+    "firstSeenAt": "2026-12-08T01:02:32.908Z",
+    "lastSeenAt": "2026-12-08T01:02:32.908Z",
+    "dateScraped": "2026-12-08T01:02:32.908Z"
+  },
+  {
+    "company": "Akuna Capital",
+    "title": "Trading Sneak Peek Program: May 2027 (Reaching Women+) Chicago",
+    "url": "https://akunacapital.com/careers/job/8011686/trading-sneak-peek-program-may-2027-reaching-women?gh_jid=8011686",
+    "category": "program",
+    "jobTrack": null,
+    "categoryConfidence": 0.706231044177404,
+    "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
+    "firstSeenAt": "2026-12-08T01:02:32.908Z",
+    "lastSeenAt": "2026-12-08T01:02:32.908Z",
+    "dateScraped": "2026-12-08T01:02:32.908Z"
   }
 ]
