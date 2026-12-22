@@ -8,8 +8,8 @@
     "categoryConfidence": 0.8495358830075654,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-06-24T19:30:52.838Z",
-    "lastSeenAt": "2026-12-21T20:44:19.863Z",
-    "dateScraped": "2026-12-21T20:44:19.863Z"
+    "lastSeenAt": "2026-12-22T03:01:46.531Z",
+    "dateScraped": "2026-12-22T03:01:46.531Z"
   },
   {
     "company": "PDT Partners",
@@ -20,8 +20,8 @@
     "categoryConfidence": 0.9107491036029958,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-12-21T20:45:22.389Z",
-    "dateScraped": "2026-12-21T20:45:22.389Z"
+    "lastSeenAt": "2026-12-22T03:02:39.185Z",
+    "dateScraped": "2026-12-22T03:02:39.185Z"
   },
   {
     "company": "PDT Partners",
@@ -32,8 +32,8 @@
     "categoryConfidence": 0.8770156044649231,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-12-21T20:45:22.389Z",
-    "dateScraped": "2026-12-21T20:45:22.389Z"
+    "lastSeenAt": "2026-12-22T03:02:39.185Z",
+    "dateScraped": "2026-12-22T03:02:39.185Z"
   },
   {
     "company": "Group One Trading",
@@ -44,8 +44,8 @@
     "categoryConfidence": 0.8538753724343991,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-09-14T16:07:53.157Z",
-    "lastSeenAt": "2026-12-21T20:44:19.863Z",
-    "dateScraped": "2026-12-21T20:44:19.863Z"
+    "lastSeenAt": "2026-12-22T03:01:46.531Z",
+    "dateScraped": "2026-12-22T03:01:46.531Z"
   },
   {
     "company": "G-Research",
@@ -53,11 +53,11 @@
     "url": "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer",
     "category": "new-grad",
     "jobTrack": null,
-    "categoryConfidence": 0.793910199458048,
+    "categoryConfidence": 0.794984350460661,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-05T19:01:40.587Z",
-    "lastSeenAt": "2026-12-21T20:44:01.080Z",
-    "dateScraped": "2026-12-21T20:44:01.080Z"
+    "lastSeenAt": "2026-12-22T03:01:28.540Z",
+    "dateScraped": "2026-12-22T03:01:28.540Z"
   },
   {
     "company": "PDT Partners",
@@ -68,8 +68,8 @@
     "categoryConfidence": 0.8618105839780819,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-08T00:01:34.069Z",
-    "lastSeenAt": "2026-12-21T20:45:22.389Z",
-    "dateScraped": "2026-12-21T20:45:22.389Z"
+    "lastSeenAt": "2026-12-22T03:02:39.185Z",
+    "dateScraped": "2026-12-22T03:02:39.185Z"
   },
   {
     "company": "WorldQuant",
@@ -80,8 +80,8 @@
     "categoryConfidence": 0.7992461176159276,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-12-21T20:47:00.289Z",
-    "dateScraped": "2026-12-21T20:47:00.289Z"
+    "lastSeenAt": "2026-12-22T03:04:14.867Z",
+    "dateScraped": "2026-12-22T03:04:14.867Z"
   },
   {
     "company": "WorldQuant",
@@ -92,8 +92,8 @@
     "categoryConfidence": 0.82030152776165,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-12-21T20:47:00.289Z",
-    "dateScraped": "2026-12-21T20:47:00.289Z"
+    "lastSeenAt": "2026-12-22T03:04:14.867Z",
+    "dateScraped": "2026-12-22T03:04:14.867Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -104,8 +104,8 @@
     "categoryConfidence": 0.9188851241313432,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-21T11:27:36.842Z",
-    "dateScraped": "2026-12-21T11:27:36.842Z"
+    "lastSeenAt": "2026-12-22T03:00:41.238Z",
+    "dateScraped": "2026-12-22T03:00:41.238Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -116,8 +116,8 @@
     "categoryConfidence": 0.8955877356942339,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-21T11:27:36.842Z",
-    "dateScraped": "2026-12-21T11:27:36.842Z"
+    "lastSeenAt": "2026-12-22T03:00:41.238Z",
+    "dateScraped": "2026-12-22T03:00:41.238Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -128,8 +128,8 @@
     "categoryConfidence": 0.9484760817193281,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-21T11:27:36.842Z",
-    "dateScraped": "2026-12-21T11:27:36.842Z"
+    "lastSeenAt": "2026-12-22T03:00:41.238Z",
+    "dateScraped": "2026-12-22T03:00:41.238Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -140,8 +140,8 @@
     "categoryConfidence": 0.8244019332756262,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-21T11:27:36.842Z",
-    "dateScraped": "2026-12-21T11:27:36.842Z"
+    "lastSeenAt": "2026-12-22T03:00:41.238Z",
+    "dateScraped": "2026-12-22T03:00:41.238Z"
   },
   {
     "company": "Akuna Capital",
@@ -152,8 +152,8 @@
     "categoryConfidence": 0.6744994539479834,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-21T20:41:49.702Z",
-    "dateScraped": "2026-12-21T20:41:49.702Z"
+    "lastSeenAt": "2026-12-22T02:59:02.864Z",
+    "dateScraped": "2026-12-22T02:59:02.864Z"
   },
   {
     "company": "Akuna Capital",
@@ -164,8 +164,8 @@
     "categoryConfidence": 0.6672174923541141,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-21T20:41:49.702Z",
-    "dateScraped": "2026-12-21T20:41:49.702Z"
+    "lastSeenAt": "2026-12-22T02:59:02.864Z",
+    "dateScraped": "2026-12-22T02:59:02.864Z"
   },
   {
     "company": "Akuna Capital",
@@ -176,8 +176,8 @@
     "categoryConfidence": 0.706231044177404,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-21T20:41:49.702Z",
-    "dateScraped": "2026-12-21T20:41:49.702Z"
+    "lastSeenAt": "2026-12-22T02:59:02.864Z",
+    "dateScraped": "2026-12-22T02:59:02.864Z"
   },
   {
     "company": "Akuna Capital",
@@ -188,8 +188,8 @@
     "categoryConfidence": 0.8319356737849688,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-12T04:55:35.613Z",
-    "lastSeenAt": "2026-12-21T20:41:49.702Z",
-    "dateScraped": "2026-12-21T20:41:49.702Z"
+    "lastSeenAt": "2026-12-22T02:59:02.864Z",
+    "dateScraped": "2026-12-22T02:59:02.864Z"
   },
   {
     "company": "Brevan Howard",
@@ -200,8 +200,8 @@
     "categoryConfidence": 0.8859728714648708,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Brevan Howard",
@@ -212,8 +212,8 @@
     "categoryConfidence": 0.8848365136475822,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Brevan Howard",
@@ -224,8 +224,8 @@
     "categoryConfidence": 0.8824892712201131,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Brevan Howard",
@@ -236,8 +236,8 @@
     "categoryConfidence": 0.8535884317857512,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Brevan Howard",
@@ -248,8 +248,8 @@
     "categoryConfidence": 0.8497377254938491,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Brevan Howard",
@@ -260,8 +260,8 @@
     "categoryConfidence": 0.8594456790443927,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-21T20:42:56.101Z",
-    "dateScraped": "2026-12-21T20:42:56.101Z"
+    "lastSeenAt": "2026-12-22T03:00:04.512Z",
+    "dateScraped": "2026-12-22T03:00:04.512Z"
   },
   {
     "company": "Optiver",
@@ -272,8 +272,8 @@
     "categoryConfidence": 0.9108325673388906,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-18T14:38:43.151Z",
-    "lastSeenAt": "2026-12-21T20:45:16.270Z",
-    "dateScraped": "2026-12-21T20:45:16.270Z"
+    "lastSeenAt": "2026-12-22T03:02:32.921Z",
+    "dateScraped": "2026-12-22T03:02:32.921Z"
   },
   {
     "company": "Optiver",
@@ -284,7 +284,19 @@
     "categoryConfidence": 0.8218176456953171,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-18T14:38:43.151Z",
-    "lastSeenAt": "2026-12-21T20:45:16.270Z",
-    "dateScraped": "2026-12-21T20:45:16.270Z"
+    "lastSeenAt": "2026-12-22T03:02:32.921Z",
+    "dateScraped": "2026-12-22T03:02:32.921Z"
+  },
+  {
+    "company": "G-Research",
+    "title": "Liquidity Program ManagerLondon",
+    "url": "https://www.gresearch.com/vacancies/liquidity-program-manager",
+    "category": "program",
+    "jobTrack": null,
+    "categoryConfidence": 0.7035119467330893,
+    "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
+    "firstSeenAt": "2026-12-22T03:01:28.540Z",
+    "lastSeenAt": "2026-12-22T03:01:28.540Z",
+    "dateScraped": "2026-12-22T03:01:28.540Z"
   }
 ]
