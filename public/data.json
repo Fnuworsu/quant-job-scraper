@@ -20,8 +20,8 @@
     "categoryConfidence": 0.9107491036029958,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-12-25T12:57:49.032Z",
-    "dateScraped": "2026-12-25T12:57:49.032Z"
+    "lastSeenAt": "2026-12-25T19:34:43.707Z",
+    "dateScraped": "2026-12-25T19:34:43.707Z"
   },
   {
     "company": "PDT Partners",
@@ -32,8 +32,8 @@
     "categoryConfidence": 0.8770156044649231,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-07-24T22:59:08.674Z",
-    "lastSeenAt": "2026-12-25T12:57:49.032Z",
-    "dateScraped": "2026-12-25T12:57:49.032Z"
+    "lastSeenAt": "2026-12-25T19:34:43.707Z",
+    "dateScraped": "2026-12-25T19:34:43.707Z"
   },
   {
     "company": "Group One Trading",
@@ -53,11 +53,11 @@
     "url": "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer",
     "category": "new-grad",
     "jobTrack": null,
-    "categoryConfidence": 0.872330229922053,
+    "categoryConfidence": 0.871658939190709,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-05T19:01:40.587Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "PDT Partners",
@@ -68,8 +68,8 @@
     "categoryConfidence": 0.8618105839780819,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-08T00:01:34.069Z",
-    "lastSeenAt": "2026-12-25T12:57:49.032Z",
-    "dateScraped": "2026-12-25T12:57:49.032Z"
+    "lastSeenAt": "2026-12-25T19:34:43.707Z",
+    "dateScraped": "2026-12-25T19:34:43.707Z"
   },
   {
     "company": "WorldQuant",
@@ -80,8 +80,8 @@
     "categoryConfidence": 0.7992461176159276,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-12-25T12:59:13.449Z",
-    "dateScraped": "2026-12-25T12:59:13.449Z"
+    "lastSeenAt": "2026-12-25T19:36:09.155Z",
+    "dateScraped": "2026-12-25T19:36:09.155Z"
   },
   {
     "company": "WorldQuant",
@@ -92,8 +92,8 @@
     "categoryConfidence": 0.82030152776165,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-14T03:03:55.905Z",
-    "lastSeenAt": "2026-12-25T12:59:13.449Z",
-    "dateScraped": "2026-12-25T12:59:13.449Z"
+    "lastSeenAt": "2026-12-25T19:36:09.155Z",
+    "dateScraped": "2026-12-25T19:36:09.155Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -104,8 +104,8 @@
     "categoryConfidence": 0.9188851241313432,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-25T12:56:08.196Z",
-    "dateScraped": "2026-12-25T12:56:08.196Z"
+    "lastSeenAt": "2026-12-25T19:32:31.074Z",
+    "dateScraped": "2026-12-25T19:32:31.074Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -116,8 +116,8 @@
     "categoryConfidence": 0.8955877356942339,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-25T12:56:08.196Z",
-    "dateScraped": "2026-12-25T12:56:08.196Z"
+    "lastSeenAt": "2026-12-25T19:32:31.074Z",
+    "dateScraped": "2026-12-25T19:32:31.074Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -128,8 +128,8 @@
     "categoryConfidence": 0.9484760817193281,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-25T12:56:08.196Z",
-    "dateScraped": "2026-12-25T12:56:08.196Z"
+    "lastSeenAt": "2026-12-25T19:32:31.074Z",
+    "dateScraped": "2026-12-25T19:32:31.074Z"
   },
   {
     "company": "Cubist (Point72)",
@@ -140,8 +140,8 @@
     "categoryConfidence": 0.8244019332756262,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-10-21T02:48:04.058Z",
-    "lastSeenAt": "2026-12-25T12:56:08.196Z",
-    "dateScraped": "2026-12-25T12:56:08.196Z"
+    "lastSeenAt": "2026-12-25T19:32:31.074Z",
+    "dateScraped": "2026-12-25T19:32:31.074Z"
   },
   {
     "company": "Akuna Capital",
@@ -152,8 +152,8 @@
     "categoryConfidence": 0.6744994539479834,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-25T12:54:44.394Z",
-    "dateScraped": "2026-12-25T12:54:44.394Z"
+    "lastSeenAt": "2026-12-25T19:31:04.884Z",
+    "dateScraped": "2026-12-25T19:31:04.884Z"
   },
   {
     "company": "Akuna Capital",
@@ -164,8 +164,8 @@
     "categoryConfidence": 0.6672174923541141,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-25T12:54:44.394Z",
-    "dateScraped": "2026-12-25T12:54:44.394Z"
+    "lastSeenAt": "2026-12-25T19:31:04.884Z",
+    "dateScraped": "2026-12-25T19:31:04.884Z"
   },
   {
     "company": "Akuna Capital",
@@ -176,8 +176,8 @@
     "categoryConfidence": 0.706231044177404,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-08T01:02:32.908Z",
-    "lastSeenAt": "2026-12-25T12:54:44.394Z",
-    "dateScraped": "2026-12-25T12:54:44.394Z"
+    "lastSeenAt": "2026-12-25T19:31:04.884Z",
+    "dateScraped": "2026-12-25T19:31:04.884Z"
   },
   {
     "company": "Akuna Capital",
@@ -188,8 +188,8 @@
     "categoryConfidence": 0.8319356737849688,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-12T04:55:35.613Z",
-    "lastSeenAt": "2026-12-25T12:54:44.394Z",
-    "dateScraped": "2026-12-25T12:54:44.394Z"
+    "lastSeenAt": "2026-12-25T19:31:04.884Z",
+    "dateScraped": "2026-12-25T19:31:04.884Z"
   },
   {
     "company": "Brevan Howard",
@@ -200,8 +200,8 @@
     "categoryConfidence": 0.8859728714648708,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Brevan Howard",
@@ -212,8 +212,8 @@
     "categoryConfidence": 0.8848365136475822,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Brevan Howard",
@@ -224,8 +224,8 @@
     "categoryConfidence": 0.8824892712201131,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Brevan Howard",
@@ -236,8 +236,8 @@
     "categoryConfidence": 0.8535884317857512,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Brevan Howard",
@@ -248,8 +248,8 @@
     "categoryConfidence": 0.8497377254938491,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Brevan Howard",
@@ -260,8 +260,8 @@
     "categoryConfidence": 0.8594456790443927,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-17T20:14:05.070Z",
-    "lastSeenAt": "2026-12-25T12:55:40.411Z",
-    "dateScraped": "2026-12-25T12:55:40.411Z"
+    "lastSeenAt": "2026-12-25T19:32:00.740Z",
+    "dateScraped": "2026-12-25T19:32:00.740Z"
   },
   {
     "company": "Optiver",
@@ -272,8 +272,8 @@
     "categoryConfidence": 0.9108325673388906,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-18T14:38:43.151Z",
-    "lastSeenAt": "2026-12-25T12:57:44.313Z",
-    "dateScraped": "2026-12-25T12:57:44.313Z"
+    "lastSeenAt": "2026-12-25T19:34:38.187Z",
+    "dateScraped": "2026-12-25T19:34:38.187Z"
   },
   {
     "company": "Optiver",
@@ -284,8 +284,8 @@
     "categoryConfidence": 0.8218176456953171,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-18T14:38:43.151Z",
-    "lastSeenAt": "2026-12-25T12:57:44.313Z",
-    "dateScraped": "2026-12-25T12:57:44.313Z"
+    "lastSeenAt": "2026-12-25T19:34:38.187Z",
+    "dateScraped": "2026-12-25T19:34:38.187Z"
   },
   {
     "company": "G-Research",
@@ -296,8 +296,8 @@
     "categoryConfidence": 0.8086442208691633,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -305,11 +305,11 @@
     "url": "https://www.gresearch.com/vacancies/data-science-internship",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.9217833087077371,
+    "categoryConfidence": 0.9227563780617525,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -317,11 +317,11 @@
     "url": "https://www.gresearch.com/vacancies/machine-learning-research-internship",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.921074573546743,
+    "categoryConfidence": 0.9211318479572183,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -329,11 +329,11 @@
     "url": "https://www.gresearch.com/vacancies/natural-language-processing-internship",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.9083854344054536,
+    "categoryConfidence": 0.9072091040837589,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -341,11 +341,11 @@
     "url": "https://www.gresearch.com/vacancies/quant-research-internship",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.9282989287457946,
+    "categoryConfidence": 0.9278224858314441,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -353,11 +353,11 @@
     "url": "https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8835370391214261,
+    "categoryConfidence": 0.8852428272258543,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -365,11 +365,11 @@
     "url": "https://www.gresearch.com/vacancies/machine-learning-engineer-intern",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8877348070006634,
+    "categoryConfidence": 0.887949407980467,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "G-Research",
@@ -377,11 +377,11 @@
     "url": "https://www.gresearch.com/vacancies/software-engineering-intern",
     "category": "internship",
     "jobTrack": null,
-    "categoryConfidence": 0.8897439084802701,
+    "categoryConfidence": 0.8904836333460611,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-23T17:01:23.713Z",
-    "lastSeenAt": "2026-12-25T12:56:48.385Z",
-    "dateScraped": "2026-12-25T12:56:48.385Z"
+    "lastSeenAt": "2026-12-25T19:33:10.886Z",
+    "dateScraped": "2026-12-25T19:33:10.886Z"
   },
   {
     "company": "Teza Technologies",
@@ -392,7 +392,19 @@
     "categoryConfidence": 0.8459125981235078,
     "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
     "firstSeenAt": "2026-12-24T13:06:10.544Z",
-    "lastSeenAt": "2026-12-25T12:58:39.055Z",
-    "dateScraped": "2026-12-25T12:58:39.055Z"
+    "lastSeenAt": "2026-12-25T19:35:33.810Z",
+    "dateScraped": "2026-12-25T19:35:33.810Z"
+  },
+  {
+    "company": "Peak6",
+    "title": "Campus Student Founder / Teacher",
+    "url": "https://peak6-prod.ongig.com/jobs/marketing/austin-texas-united-states-of-america/campus-student-founder-teacher/JR105125",
+    "category": "new-grad",
+    "jobTrack": null,
+    "categoryConfidence": 0.7258717957479888,
+    "classificationModel": "Xenova/paraphrase-MiniLM-L3-v2",
+    "firstSeenAt": "2026-12-25T19:34:45.818Z",
+    "lastSeenAt": "2026-12-25T19:34:45.818Z",
+    "dateScraped": "2026-12-25T19:34:45.818Z"
   }
 ]
